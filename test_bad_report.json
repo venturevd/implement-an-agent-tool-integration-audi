@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-26T20:18:20.010542+00:00",
+    "total_calls": 1,
+    "contract_tools": 1,
+    "dry_run": true
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "violations": 1
+  },
+  "results": [
+    {
+      "call_id": "call_bad",
+      "tool": "echo",
+      "status": "failed",
+      "error": "validation",
+      "validation_errors": [
+        "message"
+      ],
+      "error_type": "schema"
+    }
+  ]
+}

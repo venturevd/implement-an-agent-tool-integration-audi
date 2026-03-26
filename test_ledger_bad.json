@@ -1,0 +1,9 @@
+{
+  "tool_calls": [
+    {
+      "call_id": "call_bad",
+      "tool_name": "echo",
+      "arguments": {}
+    }
+  ]
+}

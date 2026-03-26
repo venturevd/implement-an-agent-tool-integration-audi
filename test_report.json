@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-26T20:18:11.907179+00:00",
+    "total_calls": 2,
+    "contract_tools": 1,
+    "dry_run": true
+  },
+  "summary": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "violations": 0
+  },
+  "results": [
+    {
+      "call_id": "call_1",
+      "tool": "echo",
+      "status": "passed"
+    },
+    {
+      "call_id": "call_2",
+      "tool": "echo",
+      "status": "passed"
+    }
+  ]
+}

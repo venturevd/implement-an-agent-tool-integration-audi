@@ -1,0 +1,15 @@
+{
+  "tools": {
+    "echo": {
+      "name": "echo",
+      "description": "Echo tool",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "message": {"type": "string"}
+        },
+        "required": ["message"]
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"tools": [{"name": "none", "parameters": {"type": "object", "required": ["msg"], "properties": {"msg": {"type": "string"}}}}]}

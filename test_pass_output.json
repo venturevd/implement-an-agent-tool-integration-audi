@@ -1,0 +1,8 @@
+{
+  "audit_type": "dry-run",
+  "total_calls": 1,
+  "successful_calls": 0,
+  "schema_violations": [],
+  "decision": "PASS",
+  "generated_at": "2026-03-26T20:05:40.885601+00:00"
+}

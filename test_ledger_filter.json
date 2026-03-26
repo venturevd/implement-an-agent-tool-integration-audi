@@ -1,0 +1,20 @@
+{
+  "tool_calls": [
+    {
+      "call_id": "call_1",
+      "tool_name": "echo",
+      "arguments": {"message": "hello"},
+      "timestamp": "2025-03-26T12:00:00Z",
+      "metadata": {"agent_id": "agent_1"},
+      "run_id": "run_1"
+    },
+    {
+      "call_id": "call_2",
+      "tool_name": "echo",
+      "arguments": {"message": "world"},
+      "timestamp": "2025-03-27T12:00:00Z",
+      "metadata": {"agent_id": "agent_2"},
+      "run_id": "run_2"
+    }
+  ]
+}
